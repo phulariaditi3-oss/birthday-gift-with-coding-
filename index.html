@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Tanuja 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PAGE 1: PASSWORD -->
+<section id="screen1" class="screen active">
+    <div class="card">
+        <div class="big">💗</div>
+        <h1>A Little Surprise!</h1>
+        <p>Someone special made this for you.</p>
+        <h3>Enter Your Secret Password 🔐</h3>
+
+        <input type="password" id="password"
+               placeholder="Enter password">
+
+        <button onclick="unlock()">Unlock My Surprise 💕</button>
+        <p id="error"></p>
+    </div>
+</section>
+
+
+<!-- PAGE 2: WELCOME -->
+<section id="screen2" class="screen">
+    <div class="card">
+        <div class="big">🎀</div>
+        <h1>Happy Birthday!</h1>
+        <h2>Tanuja 💗</h2>
+        <div class="characters">🧸 🎂 🐰</div>
+        <p>Today is your special day!</p>
+        <p>Are you ready for your surprise?</p>
+        <button onclick="nextScreen(3)">Yes, Let's Go! 🥰</button>
+    </div>
+</section>
+
+
+<!-- PAGE 3: BALLOONS -->
+<section id="screen3" class="screen">
+    <h1>Pop All 4 Balloons 🎈</h1>
+    <p>Click all the balloons to continue!</p>
+
+    <div class="balloons">
+        <div class="balloon pink" onclick="popBalloon(this)">🎈</div>
+        <div class="balloon purple" onclick="popBalloon(this)">🎈</div>
+        <div class="balloon blue" onclick="popBalloon(this)">🎈</div>
+        <div class="balloon peach" onclick="popBalloon(this)">🎈</div>
+    </div>
+
+    <h3 id="balloonText">4 balloons are waiting!</h3>
+
+    <button id="balloonButton" class="hidden"
+            onclick="nextScreen(4)">
+        Next Surprise 💗
+    </button>
+</section>
+
+
+<!-- PAGE 4: CAKE -->
+<section id="screen4" class="screen">
+    <h1>Make a Wish! 🕯️</h1>
+    <p>Tap the cake to blow out the candle.</p>
+
+    <div id="cake" onclick="blowCandle()">🎂</div>
+
+    <h3 id="wishText">Close your eyes and make a wish!</h3>
+
+    <button id="cakeButton" class="hidden"
+            onclick="nextScreen(5)">
+        Continue 💕
+    </button>
+</section>
+
+
+<!-- PAGE 5: ROSE BOUQUET -->
+<section id="screen5" class="screen">
+    <div class="card">
+        <h1>A Bouquet For You 🌹</h1>
+        <div class="bouquet">💐</div>
+        <h2>For My Beautiful Friend</h2>
+        <p>
+            A beautiful bouquet for a beautiful soul.
+            May your life always bloom with happiness!
+        </p>
+        <button onclick="nextScreen(6)">Continue 🌷</button>
+    </div>
+</section>
+
+
+<!-- PAGE 6: PHOTO GALLERY -->
+<section id="screen6" class="screen">
+    <h1>Our Beautiful Memories 📸</h1>
+    <p>Every picture tells a beautiful story!</p>
+
+    <div class="gallery">
+
+        <img src="images/friend.jpg.jpeg"
+             alt="Tanuja" onerror="imageError(this)">
+
+        <img src="images/memory1.jpg.jpeg"
+             alt="Memory 1" onerror="imageError(this)">
+
+        <img src="images/memory2.jpg.jpeg"
+             alt="Memory 2" onerror="imageError(this)">
+
+        <img src="images/memory3.jpg.jpeg"
+             alt="Memory 3" onerror="imageError(this)">
+
+        <img src="images/memory4.jpg.jpeg"
+             alt="Memory 4" onerror="imageError(this)">
+
+    </div>
+
+    <h2>My Favourite Person Tanuja 💗</h2>
+    <p>Every memory with you is special!</p>
+
+    <button onclick="nextScreen(7)">Read My Letter 💌</button>
+</section>
+
+
+<!-- PAGE 7: LETTER -->
+<section id="screen7" class="screen">
+    <h1>A Letter From My Heart 💌</h1>
+
+    <div class="letter">
+        <h2>Dear Tanuja ❤️</h2>
+
+        <p>
+            Happy Birthday to my sweetest friend!
+        </p>
+
+        <p>
+            Today is all about you. I wish your life
+            is filled with unlimited happiness,
+            beautiful memories and endless success.
+        </p>
+
+        <p>
+            Thank you for being such a special part
+            of my life. Your friendship means a lot
+            to me.
+        </p>
+
+        <p>
+            May all your dreams come true.
+            Keep smiling, keep shining and always
+            stay the same beautiful person.
+        </p>
+
+        <p>
+            I hope our friendship lasts forever.
+            You deserve all the happiness in the world!
+        </p>
+
+        <h2>Lots of Love! 💗</h2>
+        <h3>From Your Best Friend 🌸</h3>
+    </div>
+
+    <button onclick="nextScreen(8)">Final Surprise 🎁</button>
+</section>
+
+
+<!-- PAGE 8: FINAL CELEBRATION -->
+<section id="screen8" class="screen">
+    <div class="big">🎉🎂💗</div>
+
+    <h1>Happy Birthday Tanuja!</h1>
+
+    <div class="characters">🎀 🧸 🎀</div>
+
+    <h2>Keep Smiling Always! 🥰</h2>
+
+    <p>
+        You are not just a friend,
+        you are a beautiful part of my life.
+    </p>
+
+    <h1>Love You Bestie! ❤️</h1>
+
+    <button onclick="restartWebsite()">Replay Surprise 🔄</button>
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
